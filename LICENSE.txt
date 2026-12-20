@@ -1,0 +1,6 @@
+Energy Pricing Lab
+Copyright © Denis Lontkovskiy. All rights reserved.
+
+This statement applies to the original application code, design and documentation. The independent synthetic dataset is covered by DATA_LICENSE.txt. Third-party components retain the rights of their respective licences in THIRD_PARTY_NOTICES.txt. Historical research data is excluded from distribution.
+
+Всички права върху оригиналния код, дизайн и документация са запазени. Приложимите лицензи за синтетичните данни и софтуера от трети страни са в DATA_LICENSE.txt и THIRD_PARTY_NOTICES.txt. Историческите изследователски данни не се разпространяват.

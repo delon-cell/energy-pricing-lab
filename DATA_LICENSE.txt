@@ -1,0 +1,14 @@
+BG-SYNTH-2025-V1, version 1.0
+Synthetic Market Scenario — 2025 / Синтетичен пазарен сценарий — 2025
+Creator and attribution / Автор и признание: Denis Lontkovskiy, Energy Pricing Lab
+Canonical file / Каноничен файл: bg-synth-2025-v1.json
+SHA-256: 69ecd8af507b117fa75124909e3c79420f4c6aec6159882483f896919689a9d6
+
+Independent synthetic electricity price scenario for 8,760 hourly intervals in the Europe/Sofia calendar year 2025, in EUR/MWh.
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+Licence deed: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en
+Suggested credit: “Energy Pricing Lab — BG-SYNTH-2025-V1 v1.0” by Denis Lontkovskiy, under CC BY 4.0. Link to the dataset and licence, and indicate any changes when sharing an adaptation.
+
+Самостоятелно генериран синтетичен сценарий с 8 760 почасови интервала за 2025 г. (Europe/Sofia). Посочете автора, източника, лиценза и направените промени при повторно използване. Лицензът се отнася до този синтетичен набор.
