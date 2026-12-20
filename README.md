@@ -6,6 +6,8 @@
 
 Energy Pricing Lab is an interactive professional portfolio for exploring electricity procurement, product pricing, consumption, supplier profitability and financial risk. The public edition uses an independently generated 2025 market scenario with 8,760 hourly intervals in Europe/Sofia. Visitors can use it without registration, software installation or data uploads.
 
+Version 1.0.1 adds locally rendered formulas, bilingual symbol tables and worked examples in Methodology & About. Версия 1.0.1 добавя локално изобразени формули, двуезични таблици с означения и числови примери.
+
 ## What you can explore
 
 - **Overview** introduces the active dataset and its coverage.
