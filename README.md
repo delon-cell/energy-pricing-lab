@@ -2,6 +2,8 @@
 
 **Electricity Market Intelligence & Product Analytics**
 
+[Open Energy Pricing Lab / Отворете Energy Pricing Lab](https://delon-cell.github.io/energy-pricing-lab/)
+
 Energy Pricing Lab is an interactive professional portfolio for exploring electricity procurement, product pricing, consumption, supplier profitability and financial risk. The public edition uses an independently generated 2025 market scenario with 8,760 hourly intervals in Europe/Sofia. Visitors can use it without registration, software installation or data uploads.
 
 ## What you can explore
